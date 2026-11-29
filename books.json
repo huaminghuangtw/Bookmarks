@@ -5,7 +5,7 @@
             "due_date": "",
             "notes": "• [Books that everyone should read at least once](https://www.goodreads.com/list/show/264.Books_That_Everyone_Should_Read_At_Least_Once)\n• [Most influential books under 100 pages](https://www.goodreads.com/list/show/29560.Most_influential_books_under_100_pages)\n• [Project Gutenberg, a library of over 75,000 free eBooks](https://www.gutenberg.org)\n• [Discover books recommended by the world's most influential people](https://www.mostrecommendedbooks.com)\n• [Books From Taiwan](https://booksfromtaiwan.moc.gov.tw)\n• [Stripe Press — Ideas for progress](https://press.stripe.com)",
             "creation_date": "Aug 16, 2026 at 16:07",
-            "modified_date": "Nov 26, 2026 at 07:59",
+            "modified_date": "Nov 28, 2026 at 14:11",
             "flagged": false,
             "subtasks": [
                 {
@@ -85,6 +85,19 @@
                     "priority": "None",
                     "name": "Eldar Shafir · Sendhil Mullainathan〡Scarcity: Why Having Too Little Means So Much",
                     "url": "https://www.google.com/search?q=Eldar+Shafir+%C2%B7+Sendhil+Mullainathan+Scarcity:+Why+Having+Too+Little+Means+So+Much"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "❤️ Favorites",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Nov 28, 2026 at 14:11",
+                    "modified_date": "Nov 28, 2026 at 14:11",
+                    "flagged": false,
+                    "list": "◻️ Books",
+                    "priority": "None",
+                    "name": "許文龍〡零與無限大",
+                    "url": "https://www.google.com/search?q=%E8%A8%B1%E6%96%87%E9%BE%8D+%E9%9B%B6%E8%88%87%E7%84%A1%E9%99%90%E5%A4%A7"
                 }
             ],
             "list": "◻️ Books",
