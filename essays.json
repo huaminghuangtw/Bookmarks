@@ -5,7 +5,7 @@
             "due_date": "",
             "notes": "",
             "creation_date": "Nov 29, 2024 at 00:31",
-            "modified_date": "Nov 29, 2026 at 11:18",
+            "modified_date": "Nov 30, 2026 at 11:41",
             "flagged": false,
             "subtasks": [
                 {
@@ -98,6 +98,19 @@
                     "priority": "None",
                     "name": "從陳建仁的選擇，看我們是否已成為物質的奴隸",
                     "url": "https://vocus.cc/article/5ebe0837fd89780001507e13"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "❤️ Favorites",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Nov 30, 2026 at 11:41",
+                    "modified_date": "Nov 30, 2026 at 11:52",
+                    "flagged": false,
+                    "list": "◻️ Essays",
+                    "priority": "None",
+                    "name": "Stay in the Game",
+                    "url": "https://www.albertbridgecapital.com/post/stay-in-the-game"
                 },
                 {
                     "tags": "",
