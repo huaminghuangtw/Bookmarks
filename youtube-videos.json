@@ -176,6 +176,19 @@
                     "priority": "None",
                     "name": "20 mins〡TEDx Talks〡How Will You Measure Your Life? Clay Christensen at TEDxBoston",
                     "url": "https://youtu.be/tvos4nORf_Y"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "❤️ Favorites",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Aug 18, 2026 at 22:25",
+                    "modified_date": "Dec 1, 2026 at 16:53",
+                    "flagged": false,
+                    "list": "◻️ YouTube Videos",
+                    "priority": "None",
+                    "name": "45 mins〡securitylectures〡Hamming, \"You and Your Research\" (June 6, 1995)",
+                    "url": "https://youtu.be/a1zDuOPkMSw"
                 }
             ],
             "list": "◻️ YouTube Videos",
@@ -1244,32 +1257,6 @@
                     "priority": "None",
                     "name": "65 mins〡Deepak Malhotra〡How to Negotiate Your Job Offer - Prof. Deepak Malhotra (Harvard Business School)",
                     "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/youtu.be%5C/km2Hd_xgo9Q%22,%22brainFoodTitle%22:%22How%20to%20Negotiate%20Your%20Job%20Offer%20-%20Prof.%20Deepak%20Malhotra%20(Harvard%20Business%20School)%22,%22parentReminder%22:%22Education%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20YouTube%20Videos%22%7D"
-                },
-                {
-                    "tags": "",
-                    "parent_reminder": "Education",
-                    "due_date": "",
-                    "notes": "* Hamming telling me as politely as possible how disappointed he is in me.\n* YouTube - what great treasures you carry! 😮\n* Incredibly insightful. I revisit this lecture from time to time. Emphasizes how to think.\n* Luck is s real thing . My friend is so unlucky that he opened a funeral parlour in a medium sized Mid West town and people stopped dying .\n* 17:41 “Aiming at nothing guarantees you will hit it every time.” Zig Ziglar",
-                    "creation_date": "Aug 18, 2026 at 22:25",
-                    "modified_date": "Nov 24, 2026 at 08:09",
-                    "flagged": false,
-                    "list": "◻️ YouTube Videos",
-                    "priority": "None",
-                    "name": "45 mins〡securitylectures〡Hamming, \"You and Your Research\" (June 6, 1995)",
-                    "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/youtu.be%5C/a1zDuOPkMSw%22,%22brainFoodTitle%22:%22Hamming,%20%5C%22You%20and%20Your%20Research%5C%22%20(June%206,%201995)%22,%22parentReminder%22:%22Education%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20YouTube%20Videos%22%7D"
-                },
-                {
-                    "tags": "",
-                    "parent_reminder": "Education",
-                    "due_date": "",
-                    "notes": "",
-                    "creation_date": "Aug 18, 2026 at 22:25",
-                    "modified_date": "Nov 24, 2026 at 08:09",
-                    "flagged": false,
-                    "list": "◻️ YouTube Videos",
-                    "priority": "None",
-                    "name": "45 mins〡Hamming on Hamming: Learning to Learn〡31 Hamming, Learning to Learn: You and Your Research, 6 June 1995",
-                    "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/youtu.be%5C/e3msMuwqp-o%22,%22brainFoodTitle%22:%2231%20Hamming,%20Learning%20to%20Learn:%20You%20and%20Your%20Research,%206%20June%201995%22,%22parentReminder%22:%22Education%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20YouTube%20Videos%22%7D"
                 },
                 {
                     "tags": "",
