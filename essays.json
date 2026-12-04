@@ -4,45 +4,6 @@
             "tags": "",
             "due_date": "",
             "notes": "",
-            "creation_date": "Dec 3, 2026 at 18:48",
-            "modified_date": "Dec 3, 2026 at 19:27",
-            "flagged": false,
-            "subtasks": [],
-            "list": "◻️ Essays",
-            "priority": "None",
-            "name": "[I’ve quit social media with zero willpower](https://adam.ci/train/quit-social-media/)",
-            "url": "https://adam.ci/train/quit-social-media/"
-        },
-        {
-            "tags": "",
-            "due_date": "",
-            "notes": "",
-            "creation_date": "Dec 3, 2026 at 18:47",
-            "modified_date": "Dec 3, 2026 at 19:27",
-            "flagged": false,
-            "subtasks": [],
-            "list": "◻️ Essays",
-            "priority": "None",
-            "name": "[How to build a habit that sticks](https://adam.ci/train/how-to-build-habits/)",
-            "url": "https://adam.ci/train/how-to-build-habits/"
-        },
-        {
-            "tags": "",
-            "due_date": "",
-            "notes": "",
-            "creation_date": "Dec 3, 2026 at 18:48",
-            "modified_date": "Dec 3, 2026 at 19:27",
-            "flagged": false,
-            "subtasks": [],
-            "list": "◻️ Essays",
-            "priority": "None",
-            "name": "[Turn down the noise](https://adam.ci/train/turn-down-noise/)",
-            "url": "https://adam.ci/train/turn-down-noise/"
-        },
-        {
-            "tags": "",
-            "due_date": "",
-            "notes": "",
             "creation_date": "Nov 29, 2024 at 00:31",
             "modified_date": "Nov 30, 2026 at 11:41",
             "flagged": false,
@@ -1243,6 +1204,19 @@
                     "priority": "None",
                     "name": "Understanding ChatGPT Work",
                     "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/simonwillison.net%5C/2026%5C/Aug%5C/30%5C/understanding-chatgpt-work%5C/%22,%22brainFoodTitle%22:%22Understanding%20ChatGPT%20Work%22,%22parentReminder%22:%222000%E2%80%933000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "2000–3000 words",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Dec 4, 2026 at 13:05",
+                    "modified_date": "Dec 4, 2026 at 13:05",
+                    "flagged": false,
+                    "list": "◻️ Essays",
+                    "priority": "None",
+                    "name": "How to build a habit that sticks",
+                    "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/adam.ci%5C/train%5C/how-to-build-habits%5C/%22,%22brainFoodTitle%22:%22How%20to%C2%A0build%20a%C2%A0habit%20that%20sticks%22,%22parentReminder%22:%222000%E2%80%933000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
                 }
             ],
             "list": "◻️ Essays",
@@ -1985,6 +1959,32 @@
                     "priority": "None",
                     "name": "Less is more, more or less",
                     "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/jakub.kr%5C/writing%5C/less-is-more%22,%22brainFoodTitle%22:%22Less%20is%20more,%20more%20or%20less%22,%22parentReminder%22:%221000%E2%80%932000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "1000–2000 words",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Dec 4, 2026 at 13:05",
+                    "modified_date": "Dec 4, 2026 at 13:05",
+                    "flagged": false,
+                    "list": "◻️ Essays",
+                    "priority": "None",
+                    "name": "I’ve quit social media with zero willpower",
+                    "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/adam.ci%5C/train%5C/quit-social-media%5C/%22,%22brainFoodTitle%22:%22I%E2%80%99ve%20quit%20social%20media%20with%20zero%20willpower%22,%22parentReminder%22:%221000%E2%80%932000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "1000–2000 words",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Dec 4, 2026 at 13:05",
+                    "modified_date": "Dec 4, 2026 at 13:05",
+                    "flagged": false,
+                    "list": "◻️ Essays",
+                    "priority": "None",
+                    "name": "Turn down the noise",
+                    "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/adam.ci%5C/train%5C/turn-down-noise%5C/%22,%22brainFoodTitle%22:%22Turn%20down%20the%C2%A0noise%22,%22parentReminder%22:%221000%E2%80%932000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
                 }
             ],
             "list": "◻️ Essays",
