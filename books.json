@@ -1869,6 +1869,19 @@
                     "priority": "None",
                     "name": "Alan C. Greenberg〡Memos from the Chairman",
                     "url": ""
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "Business & Economics",
+                    "due_date": "",
+                    "notes": "我生命中的一段歷險",
+                    "creation_date": "Dec 14, 2026 at 08:13",
+                    "modified_date": "Dec 14, 2026 at 08:13",
+                    "flagged": false,
+                    "list": "◻️ Books",
+                    "priority": "None",
+                    "name": "Robert Iger〡The Ride of a Lifetime: Lessons in Creative Leadership from 15 Years as CEO of the Walt Disney Company",
+                    "url": ""
                 }
             ],
             "list": "◻️ Books",
@@ -5737,11 +5750,11 @@
                     "due_date": "",
                     "notes": "",
                     "creation_date": "Dec 11, 2026 at 07:20",
-                    "modified_date": "Dec 11, 2026 at 07:52",
+                    "modified_date": "Dec 14, 2026 at 08:14",
                     "flagged": false,
                     "list": "◻️ Books",
                     "priority": "None",
-                    "name": "徐國峰 | 跑者如何以身練心：第一本出自專業教練，專為跑者設計的「心智與心志」訓練策略",
+                    "name": "徐國峰〡跑者如何以身練心：第一本出自專業教練，專為跑者設計的「心智與心志」訓練策略",
                     "url": ""
                 },
                 {
@@ -5909,6 +5922,19 @@
             "list": "◻️ Books",
             "priority": "None",
             "name": "Education",
+            "url": ""
+        },
+        {
+            "tags": "",
+            "due_date": "Dec 15, 2026 at 00:00",
+            "notes": "",
+            "creation_date": "Dec 15, 2026 at 16:40",
+            "modified_date": "Dec 15, 2026 at 16:40",
+            "flagged": false,
+            "subtasks": [],
+            "list": "◻️ Books",
+            "priority": "None",
+            "name": "陳彥博〡越跑越懂得",
             "url": ""
         }
     ]
