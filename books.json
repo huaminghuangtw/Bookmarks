@@ -5351,7 +5351,7 @@
             "due_date": "",
             "notes": "",
             "creation_date": "Aug 16, 2026 at 16:08",
-            "modified_date": "Dec 11, 2026 at 08:04",
+            "modified_date": "Dec 15, 2026 at 17:03",
             "flagged": false,
             "subtasks": [
                 {
@@ -5763,11 +5763,24 @@
                     "due_date": "",
                     "notes": "",
                     "creation_date": "Dec 11, 2026 at 07:24",
-                    "modified_date": "Dec 11, 2026 at 07:52",
+                    "modified_date": "Dec 15, 2026 at 17:03",
                     "flagged": false,
                     "list": "◻️ Books",
                     "priority": "None",
                     "name": "徐國峰〡KFCS跑力提升訓練系統：體能×力量×技術×計畫，全面解析科學化跑步訓練",
+                    "url": ""
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "中文書",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Dec 15, 2026 at 16:40",
+                    "modified_date": "Dec 15, 2026 at 17:03",
+                    "flagged": false,
+                    "list": "◻️ Books",
+                    "priority": "None",
+                    "name": "陳彥博〡越跑越懂得：亞洲第一極地超馬選手陳彥博想告訴你的事",
                     "url": ""
                 }
             ],
@@ -5926,15 +5939,15 @@
         },
         {
             "tags": "",
-            "due_date": "Dec 15, 2026 at 00:00",
+            "due_date": "",
             "notes": "",
-            "creation_date": "Dec 15, 2026 at 16:40",
-            "modified_date": "Dec 15, 2026 at 16:40",
+            "creation_date": "Dec 16, 2026 at 16:12",
+            "modified_date": "Dec 16, 2026 at 16:45",
             "flagged": false,
             "subtasks": [],
             "list": "◻️ Books",
             "priority": "None",
-            "name": "陳彥博〡越跑越懂得",
+            "name": "Martha Beck | The Way of Integrity",
             "url": ""
         }
     ]
