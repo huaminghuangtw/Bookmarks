@@ -2713,19 +2713,6 @@
                     "flagged": false,
                     "list": "◻️ Essays",
                     "priority": "None",
-                    "name": "lowering your life’s requirements",
-                    "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/mnmlist.com%5C/requirements%5C/%22,%22brainFoodTitle%22:%22lowering%20your%20life%E2%80%99s%20requirements%22,%22parentReminder%22:%220%E2%80%931000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
-                },
-                {
-                    "tags": "",
-                    "parent_reminder": "0–1000 words",
-                    "due_date": "",
-                    "notes": "",
-                    "creation_date": "Nov 16, 2026 at 08:45",
-                    "modified_date": "Nov 24, 2026 at 08:04",
-                    "flagged": false,
-                    "list": "◻️ Essays",
-                    "priority": "None",
                     "name": "Just a moment...",
                     "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/www.densediscovery.com%5C/issues%5C/345%22,%22brainFoodTitle%22:%22Just%20a%20moment...%22,%22parentReminder%22:%220%E2%80%931000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
                 },
