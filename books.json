@@ -4852,6 +4852,19 @@
                     "priority": "None",
                     "name": "Rolf Dobelli〡The Art of the Good Life: Clear Thinking for Business and a Better Life",
                     "url": ""
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "Self-Help",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Dec 16, 2026 at 19:18",
+                    "modified_date": "Dec 16, 2026 at 19:19",
+                    "flagged": false,
+                    "list": "◻️ Books",
+                    "priority": "None",
+                    "name": "Martha Beck〡The Way of Integrity: Finding the Path to Your True Self (Oprah's Book Club)",
+                    "url": ""
                 }
             ],
             "list": "◻️ Books",
@@ -5935,19 +5948,6 @@
             "list": "◻️ Books",
             "priority": "None",
             "name": "Education",
-            "url": ""
-        },
-        {
-            "tags": "",
-            "due_date": "",
-            "notes": "",
-            "creation_date": "Dec 16, 2026 at 16:12",
-            "modified_date": "Dec 16, 2026 at 16:45",
-            "flagged": false,
-            "subtasks": [],
-            "list": "◻️ Books",
-            "priority": "None",
-            "name": "Martha Beck | The Way of Integrity",
             "url": ""
         }
     ]
