@@ -5,7 +5,7 @@
             "due_date": "",
             "notes": "",
             "creation_date": "Nov 29, 2024 at 00:31",
-            "modified_date": "Dec 18, 2026 at 11:14",
+            "modified_date": "Dec 19, 2026 at 10:13",
             "flagged": false,
             "subtasks": [
                 {
@@ -156,8 +156,21 @@
                     "parent_reminder": "❤️ Favorites",
                     "due_date": "",
                     "notes": "",
+                    "creation_date": "Dec 19, 2026 at 10:13",
+                    "modified_date": "Dec 19, 2026 at 10:14",
+                    "flagged": false,
+                    "list": "◻️ Essays",
+                    "priority": "None",
+                    "name": "Details that make interfaces feel better",
+                    "url": "https://jakub.kr/writing/details-that-make-interfaces-feel-better"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "❤️ Favorites",
+                    "due_date": "",
+                    "notes": "",
                     "creation_date": "Dec 18, 2026 at 11:14",
-                    "modified_date": "Dec 18, 2026 at 11:59",
+                    "modified_date": "Dec 19, 2026 at 10:13",
                     "flagged": false,
                     "list": "◻️ Essays",
                     "priority": "None",
@@ -3055,6 +3068,19 @@
                     "priority": "None",
                     "name": "Progressive Education (#)",
                     "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/www.alfiekohn.org%5C/article%5C/progressive-education%5C/%22,%22brainFoodTitle%22:%22Progressive%20Education%20(%23)%22,%22parentReminder%22:%224000%E2%80%935000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "4000–5000 words",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Dec 20, 2026 at 05:22",
+                    "modified_date": "Dec 20, 2026 at 05:22",
+                    "flagged": false,
+                    "list": "◻️ Essays",
+                    "priority": "None",
+                    "name": "A Field Guide to Developers",
+                    "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/www.joelonsoftware.com%5C/2006%5C/09%5C/07%5C/a-field-guide-to-developers%5C/%22,%22brainFoodTitle%22:%22A%20Field%20Guide%20to%20Developers%22,%22parentReminder%22:%224000%E2%80%935000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
                 }
             ],
             "list": "◻️ Essays",
