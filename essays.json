@@ -5,7 +5,7 @@
             "due_date": "",
             "notes": "",
             "creation_date": "Nov 29, 2024 at 00:31",
-            "modified_date": "Dec 19, 2026 at 10:13",
+            "modified_date": "Dec 26, 2026 at 05:49",
             "flagged": false,
             "subtasks": [
                 {
@@ -98,6 +98,19 @@
                     "priority": "None",
                     "name": "從陳建仁的選擇，看我們是否已成為物質的奴隸",
                     "url": "https://vocus.cc/article/5ebe0837fd89780001507e13"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "❤️ Favorites",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Dec 26, 2026 at 05:49",
+                    "modified_date": "Dec 26, 2026 at 05:49",
+                    "flagged": false,
+                    "list": "◻️ Essays",
+                    "priority": "None",
+                    "name": "張忠謀：一個人沒有誠信正直，我絕對不會把他放在我身邊",
+                    "url": "https://www.businessweekly.com.tw/business/blog/3012095"
                 },
                 {
                     "tags": "",
