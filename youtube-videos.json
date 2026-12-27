@@ -3471,6 +3471,19 @@
                     "priority": "None",
                     "name": "25 mins〡StudioAlpha Podcast〡David Marquet, Former-Captain, US Navy Seals: Turn The Ship Around!",
                     "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/youtu.be%5C/ivwKQqf4ixA%22,%22brainFoodTitle%22:%22David%20Marquet,%20Former-Captain,%20US%20Navy%20Seals:%20Turn%20The%20Ship%20Around!%22,%22parentReminder%22:%22Science%20%26%20Technology%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20YouTube%20Videos%22%7D"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "Science & Technology",
+                    "due_date": "",
+                    "notes": "* 31:22 “The most dangerous thought that you can have as a creative person is to think that you know what you’re doing.\nBecause once you think you know what you’re doing, you stop looking around for other ways of doing things and you stop being able to see other ways of doing things, you become blind…”\n* I watch this presentation from time to time. Now in 2026 it has even more impact than couple of years ago. Best presentation ever made!\n* i like how the audience is initially laughing along with him, 1973 how quaint… then falls silent as they realize how dead serious he is and how far off we are in 2013.\n* Посмотрели всем ИТМО, вышли из коворкинга.... Много думали.... Плакали...\n* This is why Computer Science needs to teach courses on the history of computers and programming. All other sciences talk about their history in introductory courses but not computer science. So the history is lost.  I have taken CS courses at 4 universities and none of them talked about the history. BTW very good talk.",
+                    "creation_date": "Dec 26, 2026 at 05:33",
+                    "modified_date": "Dec 26, 2026 at 05:33",
+                    "flagged": false,
+                    "list": "◻️ YouTube Videos",
+                    "priority": "None",
+                    "name": "33 mins〡Joey Reid〡Bret Victor   The Future of Programming",
+                    "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/youtu.be%5C/8pTEmbeENF4%22,%22brainFoodTitle%22:%22Bret%20Victor%20%20%20The%20Future%20of%20Programming%22,%22parentReminder%22:%22Science%20%26%20Technology%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20YouTube%20Videos%22%7D"
                 }
             ],
             "list": "◻️ YouTube Videos",
