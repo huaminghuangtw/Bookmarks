@@ -1998,19 +1998,6 @@
                     "priority": "None",
                     "name": "I’ve quit social media with zero willpower",
                     "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/adam.ci%5C/train%5C/quit-social-media%5C/%22,%22brainFoodTitle%22:%22I%E2%80%99ve%20quit%20social%20media%20with%20zero%20willpower%22,%22parentReminder%22:%221000%E2%80%932000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
-                },
-                {
-                    "tags": "",
-                    "parent_reminder": "1000–2000 words",
-                    "due_date": "",
-                    "notes": "",
-                    "creation_date": "Dec 4, 2026 at 13:05",
-                    "modified_date": "Dec 4, 2026 at 13:05",
-                    "flagged": false,
-                    "list": "◻️ Essays",
-                    "priority": "None",
-                    "name": "Turn down the noise",
-                    "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/adam.ci%5C/train%5C/turn-down-noise%5C/%22,%22brainFoodTitle%22:%22Turn%20down%20the%C2%A0noise%22,%22parentReminder%22:%221000%E2%80%932000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
                 }
             ],
             "list": "◻️ Essays",
