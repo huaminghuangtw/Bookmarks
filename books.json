@@ -5988,6 +5988,97 @@
             "priority": "None",
             "name": "Education",
             "url": ""
+        },
+        {
+            "tags": "",
+            "due_date": "",
+            "notes": "",
+            "creation_date": "Dec 30, 2026 at 07:27",
+            "modified_date": "Dec 30, 2026 at 07:27",
+            "flagged": false,
+            "subtasks": [],
+            "list": "◻️ Books",
+            "priority": "None",
+            "name": "Richard Feynman | The Feynman Lectures on Physics",
+            "url": ""
+        },
+        {
+            "tags": "",
+            "due_date": "",
+            "notes": "",
+            "creation_date": "Dec 30, 2026 at 07:27",
+            "modified_date": "Dec 30, 2026 at 07:27",
+            "flagged": false,
+            "subtasks": [],
+            "list": "◻️ Books",
+            "priority": "None",
+            "name": "Douglas Hofstadter | Gödel, Escher, Bach",
+            "url": ""
+        },
+        {
+            "tags": "",
+            "due_date": "",
+            "notes": "",
+            "creation_date": "Dec 30, 2026 at 07:27",
+            "modified_date": "Dec 30, 2026 at 07:27",
+            "flagged": false,
+            "subtasks": [],
+            "list": "◻️ Books",
+            "priority": "None",
+            "name": "Karl Marx | Das Kapital",
+            "url": ""
+        },
+        {
+            "tags": "",
+            "due_date": "",
+            "notes": "",
+            "creation_date": "Dec 30, 2026 at 07:27",
+            "modified_date": "Dec 30, 2026 at 07:27",
+            "flagged": false,
+            "subtasks": [],
+            "list": "◻️ Books",
+            "priority": "None",
+            "name": "David Foster Wallace | Infinite Jest",
+            "url": ""
+        },
+        {
+            "tags": "",
+            "due_date": "",
+            "notes": "",
+            "creation_date": "Dec 30, 2026 at 07:27",
+            "modified_date": "Dec 30, 2026 at 07:27",
+            "flagged": false,
+            "subtasks": [],
+            "list": "◻️ Books",
+            "priority": "None",
+            "name": "Marshall McLuhan | Understanding Media",
+            "url": ""
+        },
+        {
+            "tags": "",
+            "due_date": "",
+            "notes": "",
+            "creation_date": "Dec 30, 2026 at 07:27",
+            "modified_date": "Dec 30, 2026 at 07:27",
+            "flagged": false,
+            "subtasks": [],
+            "list": "◻️ Books",
+            "priority": "None",
+            "name": "Benjamin Graham | The Intelligent Investor",
+            "url": ""
+        },
+        {
+            "tags": "",
+            "due_date": "",
+            "notes": "",
+            "creation_date": "Dec 30, 2026 at 07:27",
+            "modified_date": "Dec 30, 2026 at 07:27",
+            "flagged": false,
+            "subtasks": [],
+            "list": "◻️ Books",
+            "priority": "None",
+            "name": "Adam Smith | The Wealth of Nations",
+            "url": ""
         }
     ]
 }
