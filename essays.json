@@ -5,7 +5,7 @@
             "due_date": "",
             "notes": "",
             "creation_date": "Nov 29, 2024 at 00:31",
-            "modified_date": "Dec 26, 2026 at 05:49",
+            "modified_date": "Jan 1, 2027 at 20:21",
             "flagged": false,
             "subtasks": [
                 {
@@ -20,6 +20,32 @@
                     "priority": "None",
                     "name": "Maker's Schedule, Manager's Schedule",
                     "url": "https://paulgraham.com/makersschedule.html"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "❤️ Favorites",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Jan 1, 2027 at 11:19",
+                    "modified_date": "Jan 1, 2027 at 11:19",
+                    "flagged": false,
+                    "list": "◻️ Essays",
+                    "priority": "None",
+                    "name": "How to Do Great Work",
+                    "url": "https://www.paulgraham.com/greatwork.html"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "❤️ Favorites",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Jan 1, 2027 at 20:21",
+                    "modified_date": "Jan 2, 2027 at 13:02",
+                    "flagged": false,
+                    "list": "◻️ Essays",
+                    "priority": "None",
+                    "name": "Do Things that Don't Scale",
+                    "url": "https://paulgraham.com/ds.html"
                 },
                 {
                     "tags": "",
@@ -241,6 +267,19 @@
                     "priority": "None",
                     "name": "The Advantage Of Being A Little Underemployed",
                     "url": "https://collabfund.com/blog/the-advantage-of-being-a-little-bit-underemployed/"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "❤️ Favorites",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Nov 27, 2026 at 16:13",
+                    "modified_date": "Jan 2, 2027 at 13:02",
+                    "flagged": false,
+                    "list": "◻️ Essays",
+                    "priority": "None",
+                    "name": "Less is more, more or less",
+                    "url": "https://jakub.kr/writing/less-is-more"
                 }
             ],
             "list": "◻️ Essays",
@@ -1295,6 +1334,19 @@
                     "priority": "None",
                     "name": "Regrets for my Old Dressing Gown by Denis Diderot 1769",
                     "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/www.marxists.org%5C/reference%5C/archive%5C/diderot%5C/1769%5C/regrets.htm%22,%22brainFoodTitle%22:%22Regrets%20for%20my%20Old%20Dressing%20Gown%20by%20Denis%20Diderot%201769%22,%22parentReminder%22:%222000%E2%80%933000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "2000–3000 words",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Jan 2, 2027 at 15:32",
+                    "modified_date": "Jan 2, 2027 at 15:32",
+                    "flagged": false,
+                    "list": "◻️ Essays",
+                    "priority": "None",
+                    "name": "How Cognitive Fluency Affects Decision Making :",
+                    "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/www.uxmatters.com%5C/mt%5C/archives%5C/2011%5C/07%5C/how-cognitive-fluency-affects-decision-making.php%22,%22brainFoodTitle%22:%22How%20Cognitive%20Fluency%20Affects%20Decision%20Making%20:%22,%22parentReminder%22:%222000%E2%80%933000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
                 }
             ],
             "list": "◻️ Essays",
@@ -1991,19 +2043,6 @@
                     "parent_reminder": "1000–2000 words",
                     "due_date": "",
                     "notes": "",
-                    "creation_date": "Nov 27, 2026 at 16:13",
-                    "modified_date": "Nov 27, 2026 at 16:13",
-                    "flagged": false,
-                    "list": "◻️ Essays",
-                    "priority": "None",
-                    "name": "Less is more, more or less",
-                    "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/jakub.kr%5C/writing%5C/less-is-more%22,%22brainFoodTitle%22:%22Less%20is%20more,%20more%20or%20less%22,%22parentReminder%22:%221000%E2%80%932000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
-                },
-                {
-                    "tags": "",
-                    "parent_reminder": "1000–2000 words",
-                    "due_date": "",
-                    "notes": "",
                     "creation_date": "Dec 4, 2026 at 13:05",
                     "modified_date": "Dec 4, 2026 at 13:05",
                     "flagged": false,
@@ -2011,6 +2050,19 @@
                     "priority": "None",
                     "name": "I’ve quit social media with zero willpower",
                     "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/adam.ci%5C/train%5C/quit-social-media%5C/%22,%22brainFoodTitle%22:%22I%E2%80%99ve%20quit%20social%20media%20with%20zero%20willpower%22,%22parentReminder%22:%221000%E2%80%932000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "1000–2000 words",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Jan 1, 2027 at 10:32",
+                    "modified_date": "Jan 1, 2027 at 10:32",
+                    "flagged": false,
+                    "list": "◻️ Essays",
+                    "priority": "None",
+                    "name": "‘Overwhelming and terrifying’: the rise of climate anxiety",
+                    "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/www.theguardian.com%5C/environment%5C/2020%5C/feb%5C/10%5C/overwhelming-and-terrifying-impact-of-climate-crisis-on-mental-health%22,%22brainFoodTitle%22:%22%E2%80%98Overwhelming%20and%20terrifying%E2%80%99:%20the%20rise%20of%20climate%20anxiety%22,%22parentReminder%22:%221000%E2%80%932000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
                 }
             ],
             "list": "◻️ Essays",
@@ -2780,6 +2832,19 @@
                     "priority": "None",
                     "name": "Grounded — Jackson Dahl",
                     "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/jacksondahl.com%5C/writing%5C/grounded%22,%22brainFoodTitle%22:%22Grounded%20%E2%80%94%20Jackson%20Dahl%22,%22parentReminder%22:%220%E2%80%931000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
+                },
+                {
+                    "tags": "",
+                    "parent_reminder": "0–1000 words",
+                    "due_date": "",
+                    "notes": "",
+                    "creation_date": "Jan 1, 2027 at 10:32",
+                    "modified_date": "Jan 1, 2027 at 10:32",
+                    "flagged": false,
+                    "list": "◻️ Essays",
+                    "priority": "None",
+                    "name": "The AI Agency - A Novel GTM for Machine Learning SaaS Startups",
+                    "url": "shortcuts://run-shortcut?name=Enjoy%20Brain%20Food&input=%7B%22brainFoodURL%22:%22https:%5C/%5C/tomtunguz.com%5C/the-ai-agency-a-novel-gtm-for-machine-learning-saas-startups%5C/%22,%22brainFoodTitle%22:%22The%20AI%20Agency%20-%20A%20Novel%20GTM%20for%20Machine%20Learning%20SaaS%20Startups%22,%22parentReminder%22:%220%E2%80%931000%20words%22,%22reminderList%22:%22%E2%97%BB%EF%B8%8F%20Essays%22%7D"
                 }
             ],
             "list": "◻️ Essays",
